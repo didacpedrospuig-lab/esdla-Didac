@@ -1,0 +1,6 @@
+Frodo
+Sam
+Gandalf
+Aragorn
+Legolas
+Gimli
